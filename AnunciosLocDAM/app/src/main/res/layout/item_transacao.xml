@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+                                   xmlns:app="http://schemas.android.com/apk/res-auto"
+                                   android:layout_width="match_parent"
+                                   android:layout_height="wrap_content"
+                                   android:layout_marginHorizontal="8dp"
+                                   android:layout_marginTop="3dp"
+                                   android:layout_marginBottom="4dp"
+                                   app:cardBackgroundColor="@color/rocket_card"
+                                   app:cardCornerRadius="12dp"
+                                   app:cardElevation="0.5dp">
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="14dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivIconeTransacao"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:background="@color/rocket_input_bg"
+                android:padding="10dp"
+                android:src="@android:drawable/ic_menu_agenda"
+                app:shapeAppearanceOverlay="@style/ShapeAppearance.MaterialComponents.MediumComponent"
+                app:tint="@color/rocket_accent_teal" />
+
+        <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical"
+                android:layout_marginStart="14dp"
+                android:layout_marginEnd="8dp">
+
+            <TextView
+                    android:id="@+id/tvTitulo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Voucher Refeitório Central"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/rocket_text_primary" />
+
+            <TextView
+                    android:id="@+id/tvDescricao"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Ontem, às 12:30"
+                    android:textSize="12sp"
+                    android:textColor="@color/rocket_text_muted" />
+        </LinearLayout>
+
+        <TextView
+                android:id="@+id/tvPontos"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="-500 pts"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/rocket_error" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+              xmlns:app="http://schemas.android.com/apk/res-auto"
+              android:layout_width="match_parent"
+              android:layout_height="match_parent"
+              android:orientation="vertical"
+              android:background="@color/rocket_bg">
+
+
+
+    <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:fillViewport="true">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="32dp">
+
+            <!-- Avatar e Nome -->
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:gravity="center"
+                    android:paddingTop="20dp"
+                    android:paddingBottom="16dp">
+
+                <RelativeLayout
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content">
+
+                    <de.hdodenhof.circleimageview.CircleImageView
+                            android:id="@+id/ivAvatar"
+                            android:layout_width="86dp"
+                            android:layout_height="86dp"
+                            android:src="@drawable/ic_avatar"
+                            app:civ_border_width="3dp"
+                            app:civ_border_color="@color/rocket_accent_teal" />
+
+                    <View
+                            android:layout_width="14dp"
+                            android:layout_height="14dp"
+                            android:layout_alignEnd="@id/ivAvatar"
+                            android:layout_alignBottom="@id/ivAvatar"
+                            android:layout_marginEnd="6dp"
+                            android:layout_marginBottom="6dp"
+                            android:background="#806300" />
+                </RelativeLayout>
+
+                <TextView
+                        android:id="@+id/tvNome"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:text="João Domingos"
+                        android:textColor="@color/rocket_text_primary"
+                        android:textSize="20sp"
+                        android:textStyle="bold" />
+
+                <TextView
+                        android:id="@+id/tvCurso"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Estudante de Engenharia Informática"
+                        android:textColor="@color/rocket_text_secondary"
+                        android:textSize="13sp" />
+            </LinearLayout>
+
+            <!-- Card de Saldo -->
+            <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginBottom="16dp"
+                    app:cardBackgroundColor="@color/rocket_deep_blue"
+                    app:cardCornerRadius="16dp"
+                    app:cardElevation="2dp">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="18dp">
+
+                    <TextView
+                            android:id="@+id/lblSaldoTitulo"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="SALDO DE PONTOS\nUAN"
+                            android:textSize="11sp"
+                            android:textStyle="bold"
+                            android:textColor="#B3D1FF"
+                            android:lineSpacingMultiplier="1.1"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                            android:id="@+id/tvNivelBadge"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:background="#FFE6C2"
+                            android:text="• Nível Prata"
+                            android:textColor="#806300"
+                            android:textSize="11sp"
+                            android:textStyle="bold"
+                            android:paddingHorizontal="10dp"
+                            android:paddingVertical="4dp"
+                            app:layout_constraintEnd_toEndOf="parent"
+                            app:layout_constraintTop_toTopOf="parent" />
+
+                    <LinearLayout
+                            android:id="@+id/layoutSaldoValor"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal"
+                            android:layout_marginTop="12dp"
+                            android:gravity="center_vertical"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lblSaldoTitulo">
+
+                        <TextView
+                                android:id="@+id/tvSaldo"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="2.450"
+                                android:textColor="#FFFFFF"
+                                android:textSize="32sp"
+                                android:textStyle="bold" />
+
+                        <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="PTS"
+                                android:textColor="#B3D1FF"
+                                android:textSize="12sp"
+                                android:textStyle="bold"
+                                android:layout_marginStart="6dp" />
+                    </LinearLayout>
+
+                    <TextView
+                            android:id="@+id/lblMeta"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="24dp"
+                            android:text="Meta para Nível Ouro"
+                            android:textColor="#B3D1FF"
+                            android:textSize="11sp"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/layoutSaldoValor" />
+
+                    <TextView
+                            android:id="@+id/tvProgressoPercent"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="75%"
+                            android:textColor="#B3D1FF"
+                            android:textSize="11sp"
+                            android:textStyle="bold"
+                            android:layout_marginEnd="14dp"
+                            android:layout_marginBottom="2dp"
+                            app:layout_constraintEnd_toStartOf="@+id/btnRegistrar"
+                            app:layout_constraintBottom_toTopOf="@+id/progressBar" />
+
+                    <ProgressBar
+                            android:id="@+id/progressBar"
+                            style="?android:attr/progressBarStyleHorizontal"
+                            android:layout_width="0dp"
+                            android:layout_height="6dp"
+                            android:layout_marginTop="4dp"
+                            android:layout_marginEnd="14dp"
+                            android:progress="75"
+                            android:progressTint="#FFA500"
+                            android:progressBackgroundTint="#00284D"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toStartOf="@+id/btnRegistrar"
+                            app:layout_constraintStart_toStartOf="parent"
+                            app:layout_constraintTop_toBottomOf="@id/lblMeta" />
+
+                    <com.google.android.material.button.MaterialButton
+                            android:id="@+id/btnRegistrar"
+                            android:layout_width="wrap_content"
+                            android:layout_height="36dp"
+                            android:text="Resgatar"
+                            android:textAllCaps="false"
+                            android:textColor="@color/rocket_accent_blue"
+                            android:textStyle="bold"
+                            android:textSize="13sp"
+                            android:backgroundTint="#FFFFFF"
+                            android:insetTop="0dp"
+                            android:insetBottom="0dp"
+                            app:cornerRadius="6dp"
+                            app:layout_constraintBottom_toBottomOf="parent"
+                            app:layout_constraintEnd_toEndOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Abas Extrato / Meus Anúncios -->
+            <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="44dp"
+                    android:orientation="horizontal"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="12dp">
+
+                <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center">
+                    <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Extrato"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            android:textColor="@color/rocket_accent_blue" />
+                    <View
+                            android:layout_width="60dp"
+                            android:layout_height="2dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@color/rocket_accent_teal" />
+                </LinearLayout>
+
+                <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="match_parent"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:gravity="center">
+                    <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Meus Anúncios"
+                            android:textSize="14sp"
+                            android:textColor="@color/rocket_text_secondary" />
+                    <View
+                            android:layout_width="60dp"
+                            android:layout_height="2dp"
+                            android:layout_marginTop="6dp"
+                            android:background="@android:color/transparent" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- RecyclerView de Transações -->
+            <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rvTransacoes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:nestedScrollingEnabled="false"
+                    android:paddingHorizontal="8dp" />
+
+            <!-- Card Configurações -->
+            <androidx.cardview.widget.CardView
+                    android:id="@+id/cardConfiguracoes"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginTop="20dp"
+                    app:cardBackgroundColor="@color/rocket_card"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="1dp">
+
+                <RelativeLayout
+                        android:id="@+id/btnConfiguracoes"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:paddingHorizontal="16dp">
+
+                    <ImageView
+                            android:id="@+id/icConfig"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_centerVertical="true"
+                            android:src="@android:drawable/ic_menu_manage"
+                            app:tint="@color/rocket_text_muted" />
+
+                    <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_toEndOf="@id/icConfig"
+                            android:layout_centerVertical="true"
+                            android:layout_marginStart="14dp"
+                            android:text="Configurações da Conta"
+                            android:textStyle="bold"
+                            android:textColor="@color/rocket_text_primary"
+                            android:textSize="14sp" />
+
+                    <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:text="❯"
+                            android:textColor="@color/rocket_text_muted"
+                            android:textSize="14sp" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- Card Sair -->
+            <androidx.cardview.widget.CardView
+                    android:id="@+id/cardSair"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:layout_marginHorizontal="16dp"
+                    android:layout_marginTop="10dp"
+                    app:cardBackgroundColor="@color/rocket_card"
+                    app:cardCornerRadius="12dp"
+                    app:cardElevation="1dp">
+
+                <RelativeLayout
+                        android:id="@+id/btnSair"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:paddingHorizontal="16dp">
+
+                    <ImageView
+                            android:id="@+id/icSair"
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_centerVertical="true"
+                            android:src="@android:drawable/ic_lock_power_off"
+                            app:tint="@color/rocket_error" />
+
+                    <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_toEndOf="@id/icSair"
+                            android:layout_centerVertical="true"
+                            android:layout_marginStart="14dp"
+                            android:text="Sair da Sessão"
+                            android:textStyle="bold"
+                            android:textColor="@color/rocket_error"
+                            android:textSize="14sp" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

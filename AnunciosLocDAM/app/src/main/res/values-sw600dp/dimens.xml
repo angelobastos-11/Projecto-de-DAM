@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Sidebar fixo em tablets -->
+    <dimen name="nav_drawer_width">280dp</dimen>
+    <dimen name="nav_logo_size">80dp</dimen>
+    <dimen name="nav_header_padding">24dp</dimen>
+</resources>

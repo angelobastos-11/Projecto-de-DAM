@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Drawer retrátil em telemóveis -->
+    <dimen name="nav_drawer_width">240dp</dimen>
+    <dimen name="nav_logo_size">64dp</dimen>
+    <dimen name="nav_header_padding">16dp</dimen>
+</resources>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+                                   xmlns:app="http://schemas.android.com/apk/res-auto"
+                                   android:layout_width="match_parent"
+                                   android:layout_height="wrap_content"
+                                   android:layout_marginStart="8dp"
+                                   android:layout_marginEnd="8dp"
+                                   android:layout_marginTop="4dp"
+                                   android:layout_marginBottom="6dp"
+                                   app:cardBackgroundColor="@color/rocket_card"
+                                   app:cardCornerRadius="14dp"
+                                   app:cardElevation="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="14dp">
+
+        <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivIconeLocal"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:background="#EDF2F7"
+                android:padding="12dp"
+                android:src="@drawable/ic_menu_book" app:shapeAppearanceOverlay="@style/ShapeAppearance.MaterialComponents.MediumComponent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+                android:id="@+id/tvNomeLocal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_marginEnd="8dp"
+                android:text="Anfiteatro Nobre"
+                android:textColor="#222222"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toStartOf="@+id/tvMetragem"
+                app:layout_constraintStart_toEndOf="@id/ivIconeLocal"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+                android:id="@+id/tvMetragem"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="150m"
+                android:textColor="#8A8A8F"
+                android:textSize="11sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+                android:id="@+id/tvDescricaoLocal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Capacidade para 300 pessoas. Climatizado."
+                android:textColor="@color/rocket_text_secondary"
+                android:textSize="13sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/tvNomeLocal"
+                app:layout_constraintTop_toBottomOf="@+id/tvNomeLocal" />
+
+        <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="36dp"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/tvNomeLocal"
+                app:layout_constraintTop_toBottomOf="@+id/tvDescricaoLocal">
+
+            <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnVerAnuncios"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="6dp"
+                    android:text="Ver Anúncios"
+                    android:textSize="12sp"
+                    android:textAllCaps="false"
+                    android:textColor="@color/rocket_card"
+                    android:backgroundTint="@color/rocket_accent_teal"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:icon="@android:drawable/ic_menu_search"
+                    app:iconSize="12dp"
+                    app:cornerRadius="6dp" />
+
+            <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPublicar"
+                    style="@style/Widget.MaterialComponents.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:layout_marginStart="6dp"
+                    android:text="Publicar"
+                    android:textSize="12sp"
+                    android:textAllCaps="false"
+                    android:textColor="@color/rocket_accent_teal"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    app:strokeColor="@color/rocket_accent_teal"
+                    app:strokeWidth="1dp"
+                    app:icon="@android:drawable/ic_input_add"
+                    app:iconSize="12dp"
+                    app:iconTint="@color/rocket_accent_teal"
+                    app:cornerRadius="6dp" />
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.cardview.widget.CardView>

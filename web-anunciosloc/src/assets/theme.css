@@ -1,0 +1,18 @@
+:root {
+  --brand-bg: #121212;
+  --brand-teal: #00E5FF;
+  --brand-blue: #0D47A1;
+  --brand-glow: rgba(0, 229, 255, 0.35);
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#app {
+  min-height: 100vh;
+}

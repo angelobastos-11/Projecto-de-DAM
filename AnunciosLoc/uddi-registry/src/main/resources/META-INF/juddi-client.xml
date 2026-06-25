@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<uddiClient xmlns="urn:juddi-apache-org:v3_client" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <nodes>
+        <node>
+            <name>default</name>
+            <description>jUDDI Node</description>
+            <proxyTransport>org.apache.juddi.v3.client.transport.InVMTransport</proxyTransport>
+            <custodyTransferUrl>org.apache.juddi.v3.client.transport.InVMTransport</custodyTransferUrl>
+            <inquiryUrl>org.apache.juddi.v3.client.transport.InVMTransport</inquiryUrl>
+            <publishUrl>org.apache.juddi.v3.client.transport.InVMTransport</publishUrl>
+            <securityUrl>org.apache.juddi.v3.client.transport.InVMTransport</securityUrl>
+        </node>
+    </nodes>
+</uddiClient>

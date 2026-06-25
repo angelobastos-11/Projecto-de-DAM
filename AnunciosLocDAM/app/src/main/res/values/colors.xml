@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Rocket theme palette -->
+    <color name="rocket_bg">#121212</color>
+    <color name="rocket_sidebar_bg">#0A1628</color>
+    <color name="rocket_surface">#1E1E1E</color>
+    <color name="rocket_surface_elevated">#252525</color>
+    <color name="rocket_card">#1A2332</color>
+    <color name="rocket_deep_blue">#004E92</color>
+    <color name="rocket_accent_teal">#00F2FE</color>
+    <color name="rocket_accent_blue">#4FACFE</color>
+    <color name="rocket_text_primary">#FFFFFF</color>
+    <color name="rocket_text_secondary">#B0BEC5</color>
+    <color name="rocket_text_muted">#8FA0B0</color>
+    <color name="rocket_divider">#2A3A4A</color>
+    <color name="rocket_input_bg">#172635</color>
+    <color name="rocket_input_stroke">#24374A</color>
+    <color name="rocket_accent_teal_alpha">#3300F2FE</color>
+    <color name="rocket_gold">#FFB300</color>
+    <color name="rocket_error">#D93838</color>
+    <color name="rocket_splash_bg">#07111E</color>
+    <color name="rocket_login_bg">#0C1926</color>
+
+    <!-- Legacy aliases -->
+    <color name="colorPrimary">@color/rocket_deep_blue</color>
+    <color name="colorPrimaryDark">@color/rocket_sidebar_bg</color>
+    <color name="colorAccent">@color/rocket_accent_teal</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+</resources>

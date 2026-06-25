@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+                                   xmlns:app="http://schemas.android.com/apk/res-auto"
+                                   android:layout_width="match_parent"
+                                   android:layout_height="wrap_content"
+                                   android:layout_margin="8dp"
+                                   app:cardBackgroundColor="@color/rocket_card"
+                                   app:cardCornerRadius="12dp"
+                                   app:cardElevation="2dp">
+
+    <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+            <TextView
+                    android:id="@+id/tvAutor"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Artur Manuel"
+                    android:textSize="16sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/rocket_text_primary" />
+
+            <TextView
+                    android:id="@+id/tvData"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="10.08.2023"
+                    android:textSize="12sp"
+                    android:textColor="@color/rocket_text_muted" />
+        </LinearLayout>
+
+        <TextView
+                android:id="@+id/tvCargo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Utilizador Credenciado"
+                android:textSize="12sp"
+                android:textColor="@color/rocket_text_secondary"
+                android:layout_marginTop="2dp" />
+
+        <TextView
+                android:id="@+id/tvLocal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Mercado Central"
+                android:textSize="12sp"
+                android:textColor="@color/rocket_accent_blue"
+                android:layout_marginTop="2dp" />
+
+        <TextView
+                android:id="@+id/tvTipo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EVENTOS"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:textColor="@color/rocket_sidebar_bg"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="4dp"
+                android:layout_marginTop="8dp"
+                android:background="@color/rocket_accent_teal" />
+
+        <TextView
+                android:id="@+id/tvConteudo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Palestras sobre Inteligência Artificial aplicada ao desenvolvimento nacional no Auditorio Principal. Não perca a oportunidade de networking!"
+                android:textSize="14sp"
+                android:textColor="@color/rocket_text_secondary"
+                android:layout_marginTop="8dp"
+                android:lineSpacingExtra="2dp" />
+
+        <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp">
+
+            <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@android:drawable/ic_menu_view"
+                    app:tint="@color/rocket_text_muted" />
+
+            <TextView
+                    android:id="@+id/tvVisualizacoes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="1.2k"
+                    android:textSize="12sp"
+                    android:textColor="@color/rocket_text_muted"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="12dp" />
+
+            <ImageView
+                    android:layout_width="16dp"
+                    android:layout_height="16dp"
+                    android:src="@android:drawable/ic_menu_share"
+                    app:tint="@color/rocket_text_muted" />
+
+            <TextView
+                    android:id="@+id/tvComentarios"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="45"
+                    android:textSize="12sp"
+                    android:textColor="@color/rocket_text_muted"
+                    android:layout_marginStart="4dp" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

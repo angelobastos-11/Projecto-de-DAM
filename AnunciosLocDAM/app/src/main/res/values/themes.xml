@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AnunciosLoc" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/rocket_deep_blue</item>
+        <item name="colorPrimaryVariant">@color/rocket_deep_blue</item>
+        <item name="colorSecondary">@color/rocket_accent_teal</item>
+        <item name="colorAccent">@color/rocket_accent_teal</item>
+        <item name="android:colorBackground">@color/rocket_bg</item>
+        <item name="colorSurface">@color/rocket_surface</item>
+        <item name="android:statusBarColor">@color/rocket_sidebar_bg</item>
+        <item name="android:navigationBarColor">@color/rocket_bg</item>
+        <item name="android:windowBackground">@color/rocket_bg</item>
+        <item name="android:textColorPrimary">@color/rocket_text_primary</item>
+        <item name="android:textColorSecondary">@color/rocket_text_secondary</item>
+    </style>
+
+    <style name="Theme.Splash" parent="Theme.AnunciosLoc">
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowBackground">@color/rocket_splash_bg</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+</resources>

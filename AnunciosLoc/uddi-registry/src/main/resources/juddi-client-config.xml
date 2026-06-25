@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<juddi-client>
+    <clients>
+        <client name="default">
+            <node url="http://localhost:8080/juddi"/>
+            <class name="org.apache.juddi.v3.client.transport.JAXWSTransport"/>
+        </client>
+    </clients>
+</juddi-client>
